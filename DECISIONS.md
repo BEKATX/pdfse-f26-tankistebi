@@ -15,3 +15,5 @@ Wk8 · Field-week read: predicted 8 wash starts, real 9; widest drop after finis
 Wk8 · AI feature: Laundry Courtesy & Schedule Advisor grounded in live machine states and dorm courtesy rules to reduce idle drum time and stair trips; resident approves action · evidence: 03-build/analytics/break-readout.md, logs 01, 03, 05, 06 · owner: GU
 
 Wk9 · Persevere: continue rolling out live tracker and courtesy advisor; field week showed 9 cycles and 0 hallway disputes, Experiment 1 testing unloading reminders, AI run 1 caught detergent hallucination · evidence: 03-build/analytics/break-readout.md, 03-build/experiments/experiment-1.md, 03-build/evals/results/run-1.md · owner: BT
+
+Wk10 · Kill assumption: the business fails if dorm residents treat laundry coordination as a free amenity and churn spikes above 30% a month; we will know by the semester-pass deposit test in 04-gtm/pricing-test.md · evidence: 04-gtm/financials/unit-economics.md, 04-gtm/financials/model-12-month.csv · owner: BT

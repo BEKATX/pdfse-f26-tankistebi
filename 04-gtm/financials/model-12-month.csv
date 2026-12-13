@@ -1,0 +1,34 @@
+12-month model: KIU Dorm Laundry Tracker (Team TANKISTEBI),,,,,,,,,,,,,
+"Fill in the yellow cells only. Everything else is a formula. Label every input: observed, decided or guessed.",,,,,,,,,,,,,
+Input,Value,Label,"If observed: how many, and when. If guessed: why this number",Worst value you could plausibly see,LTV to CAC if only this changes,,,,,,,,
+REACH: new people reached each month,35,decided,Dorm capacity across Blocks F and G (~150 residents total),,,,,,,,,,
+"Cost to reach one person, GEL (hours x your hourly rate, plus cash, divided by people reached)",1.8,observed,"1.80 GEL (6 h x 10 GEL + 3 GEL stickers for 35 reached)",3.2,1.5,,,,,,,,
+ACTIVATE: share of people reached who become active,0.35,observed,11 of 31 unique link opens during field week (35.5%),,,,,,,,,,
+PAY: share of active users who pay,0.25,guessed,1 in 4 active students willing to pay for automated queue alerts,0.1,1.07,,,,,,,,
+"PRICE: what one paying customer pays per month, GEL",6,decided,Standard monthly fee (or 20 GEL semester pass),,,,,,,,,,
+"Cost to serve one paying customer per month, GEL",0.5,guessed,Serverless free tiers + Messenger API push costs (~0.40 GEL/mo),,,,,,,,,,
+LEAVE: share of paying customers who leave each month,0.1,guessed,10% churn per month (~10 month student lifecycle),0.3,0.89,,,,,,,,
+One customer,,,,,,,,,,,,,
+"Margin per customer per month, GEL (price minus cost to serve)",5.5,,,,,,,,,,,,
+Average months a customer stays (1 divided by LEAVE),10,,,,,,,,,,,,
+"Lifetime value, GEL (margin x months)",55,,,,,,,,,,,,
+"Cost to get one paying customer, GEL (CAC)",20.57,,,,,,,,,,,,
+LTV to CAC,2.67,,,,,,,,,,,,
+Payback: months until a customer repays what they cost,3.74,,,,,,,,,,,,
+Kill assumption,,,,,,,,,,,,,
+The business fails if:,"Dorm residents treat laundry tracking as a free entitlement and churn after midterms (LEAVE spikes to 30% a month).",,,,,,,,,,,,
+We will know by:,"The semester pass deposit test in 04-gtm/pricing-test.md before Lab 11.",,,,,,,,,,,,
+Who finds out (initials):,BT,,,,,,,,,,,,
+Month,1,2,3,4,5,6,7,8,9,10,11,12,Year
+REACH: people reached,35,35,35,35,35,35,35,35,35,35,35,35,420
+ACTIVATE: new active users,12.25,12.25,12.25,12.25,12.25,12.25,12.25,12.25,12.25,12.25,12.25,12.25,147
+PAY: new paying customers,3.06,3.06,3.06,3.06,3.06,3.06,3.06,3.06,3.06,3.06,3.06,3.06,36.72
+Paying customers at the start of the month,0,3.06,5.81,8.29,10.52,12.53,14.34,15.97,17.43,18.75,19.94,21.01,
+LEAVE: customers who leave,0,0.31,0.58,0.83,1.05,1.25,1.43,1.6,1.74,1.88,1.99,2.1,14.76
+Paying customers at the end of the month,3.06,5.81,8.29,10.52,12.53,14.34,15.97,17.43,18.75,19.94,21.01,21.97,
+"PRICE: revenue, GEL",18.36,34.86,49.74,63.12,75.18,86.04,95.82,104.58,112.5,119.64,126.06,131.82,1017.72
+"Cost to serve, GEL",1.53,2.91,4.15,5.26,6.27,7.17,7.99,8.72,9.38,9.97,10.51,10.99,84.85
+"Spent on reaching people, GEL",63,63,63,63,63,63,63,63,63,63,63,63,756
+"Net for the month, GEL",-46.17,-31.05,-17.41,-5.14,5.91,15.87,24.83,32.86,40.12,46.67,52.55,57.83,176.87
+"Running total, GEL",-46.17,-77.22,-94.63,-99.77,-93.86,-77.99,-53.16,-20.3,19.82,66.49,119.04,176.87,
+"Reading it: the Running total row is cash plus your own hours at the rate you chose. It turns upward in Month 5 as recurring subscriptions compound.",,,,,,,,,,,,,

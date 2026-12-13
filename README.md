@@ -8,7 +8,7 @@
 | Prototype | [v1 Mobile Prototype](https://vantage-xi-opal.vercel.app/) |
 | Live product | https://vantage-xi-opal.vercel.app/ |
 | Analytics dashboard (PostHog) | https://eu.posthog.com/shared/xZVThl43CHnV0ABr_uTaXOujZYMTTA |
-| 12-month model | coming Week 12 |
+| 12-month model | 04-gtm/financials/model-12-month.csv |
 | Pitch deck | coming Week 13 |
 | One-pager | coming Week 15 |
 
