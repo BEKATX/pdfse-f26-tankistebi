@@ -13,3 +13,5 @@ Wk7 · Gate passed: live at the README's Live product link, north star event fir
 Wk8 · Field-week read: predicted 8 wash starts, real 9; widest drop after finish (6 of 9 not unloaded, 42 min idle), actor: resident; advance booking cut, post-cycle reminder experiment next · evidence: 03-build/analytics/break-readout.md · owner: AK
 
 Wk8 · AI feature: Laundry Courtesy & Schedule Advisor grounded in live machine states and dorm courtesy rules to reduce idle drum time and stair trips; resident approves action · evidence: 03-build/analytics/break-readout.md, logs 01, 03, 05, 06 · owner: GU
+
+Wk9 · Persevere: continue rolling out live tracker and courtesy advisor; field week showed 9 cycles and 0 hallway disputes, Experiment 1 testing unloading reminders, AI run 1 caught detergent hallucination · evidence: 03-build/analytics/break-readout.md, 03-build/experiments/experiment-1.md, 03-build/evals/results/run-1.md · owner: BT
