@@ -9,7 +9,7 @@
 | Live product | https://vantage-xi-opal.vercel.app/ |
 | Analytics dashboard (PostHog) | https://eu.posthog.com/shared/xZVThl43CHnV0ABr_uTaXOujZYMTTA |
 | 12-month model | 04-gtm/financials/model-12-month.csv |
-| Pitch deck | coming Week 13 |
+| Pitch deck | 05-fundraising/pitch-deck-v1.pdf |
 | One-pager | coming Week 15 |
 
 See [DECISIONS.md](DECISIONS.md) for every product decision and the evidence behind it.
